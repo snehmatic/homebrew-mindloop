@@ -5,21 +5,21 @@
 class Mindloop < Formula
   desc "Mindloop is a comprehensive productivity suite designed for local-first workflow management."
   homepage "https://github.com/snehmatic/mindloop"
-  version "1.14.3"
+  version "1.14.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.3/mindloop_Darwin_x86_64.tar.gz"
-      sha256 "d008ad541b52977bef1340a60395b305a1eadca198bc9fb5da01b1721e1fea9a"
+      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.4/mindloop_Darwin_x86_64.tar.gz"
+      sha256 "6f1fa2ebe1eddeb665e247dba1c9f880c635f3c05a83b440e2f1daafa606a7ae"
 
       define_method(:install) do
         bin.install "mindloop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.3/mindloop_Darwin_arm64.tar.gz"
-      sha256 "471a8758105358dc8f42b0850acc991337d3bd4aa2378f861a48c8136ed3ddf4"
+      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.4/mindloop_Darwin_arm64.tar.gz"
+      sha256 "c3e9638cbc7973b42f39eb514435c918874b7fdb5e468e516f91c30ea38cfd81"
 
       define_method(:install) do
         bin.install "mindloop"
@@ -29,15 +29,15 @@ class Mindloop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.3/mindloop_Linux_x86_64.tar.gz"
-      sha256 "c7d6f40a8c3278b43bd049bdf5e4e920c18aba93189c0e1dc454963dc7fbff09"
+      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.4/mindloop_Linux_x86_64.tar.gz"
+      sha256 "61f0c197c6d1b55ffae589390f9680938eaedbb8f7bbded45dcac8bfd4c1f472"
       define_method(:install) do
         bin.install "mindloop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.3/mindloop_Linux_arm64.tar.gz"
-      sha256 "90847c69523052acf1a7794f8b22245d4eb6852f515dc21250c85698049e195b"
+      url "https://github.com/snehmatic/mindloop/releases/download/v1.14.4/mindloop_Linux_arm64.tar.gz"
+      sha256 "794e5d4ab2ad240f6ea4bdf9f602d9ca8887347209ee73ce54a70a1e4ddc1615"
       define_method(:install) do
         bin.install "mindloop"
       end
